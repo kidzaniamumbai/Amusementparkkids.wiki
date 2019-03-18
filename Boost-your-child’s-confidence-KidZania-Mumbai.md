@@ -1,0 +1,8 @@
+Have you ever felt being under confident in front of the crowd? Or you feeling incompetent to complete certain task? Well, we all have felt under confident at certain junction of our life. Be it completing certain assignment, or speaking in our school assemblies, we all have felt those jitters and nervousness. 
+
+### Amusement Park For Kids
+
+KidZania is the answer to all you questions. It is one of the leading global indoor theme park for children. KidZania provides a variety of indoor activities for kids to get a hands-on experience of adult world through our 100+ role playing activities. These activities are innovatively designed and conceptualised to imitate real life situations in order to give your child a deeper insight into the adult world.
+
+KidZania, through its activities enhances the personality of your child. With our own KidZania city, children learn to thrive in holistic environment and develop social skills to deal with their peers and society. The activities are designed to enhance your cognitive and psychomotor skills to help you balance your skills and actions. It also helps you to develop your emotional skills and decision making skills to help you analyse and win at life situations. The experience gained from KidZania helps you to explore the inner you and get an edge over others by giving a boost to your confidence and leading the crowd as a leader.
+Visit:-https://mumbai.kidzania.com/en-in/pages/blog
